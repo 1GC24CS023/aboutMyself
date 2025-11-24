@@ -1,0 +1,10 @@
+Title:Mr
+Full name:DARSHAN
+USN:1GC24CS023
+Semester:Third
+Section:A
+Branch:Computer Science
+Year of Admission:2024
+College Name:GCE
+
+
