@@ -1,11 +1,11 @@
-Title:Mr
-Full Name:DARSHAN
-USN:1GC24CS023
-Semester:Third
-Section:A
-Subject Name:Project Management with Git
-Subject code:BCS358C
-Academic year:2025-26
-Mobile No:9611711638
-My Date of Joining to GCE:15 sept-2024
+Title: Mr.
+Full Name : Sunil
+USN : 1gc24cy011
+Semester : Third
+Section : C
+Subject Name : Project Management with GIT
+Subject Code : BSC368C
+Academic Year : 2025-2026
+Mobile No : 6363121318
+Email ID : sunil18.gmail.com
 
