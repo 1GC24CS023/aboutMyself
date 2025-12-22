@@ -1,11 +1,12 @@
-Title: Mr.
-Full Name : Sunil
-USN : 1gc24cy011
+Title: Mr
+Full Name : DARSHAN
+USN : 1GC24CS023
 Semester : Third
-Section : C
+Section : A
 Subject Name : Project Management with GIT
 Subject Code : BSC368C
 Academic Year : 2025-2026
-Mobile No : 6363121318
-Email ID : sunil18.gmail.com
+Mobile No : 9611711638
+My Date of Joning to GCE:15 sept-2025
+
 
